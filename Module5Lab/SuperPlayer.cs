@@ -1,4 +1,5 @@
 using System;
+
 namespace Module5Lab
 {
     internal class SuperPlayer : Player

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Module5Lab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+362c382226c4b0a09eab054fda81e461a374bf56")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cd63fe58504963b3b5a6b867bdb09bac732300a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Module5Lab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Module5Lab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

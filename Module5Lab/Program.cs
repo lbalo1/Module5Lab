@@ -1,17 +1,18 @@
 ﻿using Module5Lab;
-using Module5Lad;
 
 Player player = new Player("Frankenstein", 1);
-player.Addpoints(100);
+player.AddPoints(100);
 
-Console.WriteLine("Welcome to the game! Your score is: " + player.GetScore() + " You have " + player.GetLivesLeft() + " lives left!");
+Console.WriteLine("Welcome to the game! Your score is: " + player.GetScore() + 
+    " You have " + player.GetLivesLeft() + " lives left!");
 
-player.Kill()
+player.Kill();
 
-Console.WriteLine("An orc attacks you. Sorry, you were killed. You have " + player.GetLivesLeft() + " lives left!");
+Console.WriteLine("An orc attacks you. Sorry, you were killed. You have " 
+    + player.GetLivesLeft() + " lives left!");
 
-//create a super player
+// Create a super player
 SuperPlayer superPlayer = new SuperPlayer();
 superPlayer.AddPoints(200);
-superPlayer.Fly();
-Console.WriteLine($"SuperPlayer score: {superPlayer.GetScore()}, Lives left: {superPlayer.GetLivesLeft()}");           
+superPlayer.Fly(); // Demonstrate the additional ability
+Console.WriteLine($"SuperPlayer score: {superPlayer.GetScore()}, Lives left: {superPlayer.GetLivesLeft()}");          
